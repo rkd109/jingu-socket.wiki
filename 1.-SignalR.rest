@@ -1,4 +1,5 @@
 why?
+
 Heroku Hosting에 dotnet core 프로젝트를 적용해보고 싶어서 dotnet core 프로젝트 샘플 중 SignalR의 샘플을 이용해서 확인 한 적 이있는데, 확인을 진행하면서 SignalR에 대해 공부한 내용을 정리 해봤습니다.
 
 1. SignalR 이란?
@@ -12,8 +13,10 @@ Heroku Hosting에 dotnet core 프로젝트를 적용해보고 싶어서 dotnet c
    출처 : http://www.taeyo.net/Columns/View.aspx?SEQ=478&PSEQ=35
 
 2. sample
+
    Msdn getting-started sample
    https://docs.microsoft.com/en-us/aspnet/signalr/overview/getting-started/tutorial-getting-started-with-signalr
+
    msdn dotnet-core2.0 ver sample
    https://blogs.msdn.microsoft.com/webdev/2017/09/14/announcing-signalr-for-asp-net-core-2-0/
 
