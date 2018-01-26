@@ -12,7 +12,10 @@ Heroku Hosting에 dotnet core 프로젝트를 적용해보고 싶어서 dotnet c
 
    출처 : http://www.taeyo.net/Columns/View.aspx?SEQ=478&PSEQ=35
 
-2. sample
+2. 참고 자료
+   
+   SignalR 공홈   
+   https://www.asp.net/signalr
 
    Msdn getting-started sample
    https://docs.microsoft.com/en-us/aspnet/signalr/overview/getting-started/tutorial-getting-started-with-signalr
