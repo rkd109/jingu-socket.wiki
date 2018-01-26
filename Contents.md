@@ -2,7 +2,7 @@
 
 목차
 
-1. SinalR 
+1. SignalR
 
 2. dotnet core Heroku hosting server deploy 
 
